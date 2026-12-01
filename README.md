@@ -1,0 +1,1 @@
+# strawberry-banner.svg
